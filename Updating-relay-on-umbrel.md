@@ -9,6 +9,10 @@ That is the multi-arch hash
 
 Update the `image` in `apps/sphinx-relay/docker-compose.yml`
 
+Update the `version` in `apps/registry.json`. 
+
+Make sure your auto-formatting didn't make a huge diff! Should just be the 2 lines.
+
 Create a branch like `sphinx-relay-v2.2.8`
 
 Open a PR to `getumbrel/umbrel` master branch with name like "Update sphinx relay to v2.2.8"
